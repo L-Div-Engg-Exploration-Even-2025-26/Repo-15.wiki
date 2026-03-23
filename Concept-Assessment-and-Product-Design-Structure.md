@@ -30,3 +30,15 @@
 ||Portability |   | Heavier or less ergonomic for transport than the baseline.|
 ||Standard parts |   | Comparable to the Datum in terms of component standardization.|
 ||Cost |   | Most cost-effective design with significantly lower manufacturing expenses.|
+
+
+|SL. No. | Subsystem|
+|--------|----------|
+|1 | cleaning mechanism|
+|2 | movement system|
+|3 | power supply|
+|4 | control system|
+|5 | safety system|
+|6 | power supply|
+
+# PRODUCT ARCHITECTURE
