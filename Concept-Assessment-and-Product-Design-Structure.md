@@ -3,7 +3,7 @@
 |-----------------|-------|----------|----------|----------|---------|
 |safety | 9 | yes | Datum | yes| yes | 
 |ease of use | 7 | yes | Datum | - | yes|
-## |portability | 5 | yes yes | Datum | - | -|
+|portability | 5 | yes yes | Datum | - | -|
 |use of standard parts | 6 | yes | Datum | yes | 0|
 |cost | 6 | - | Datum | yes | yes yes|
 |Score(+) |   | 27 | 0 | 21 | 13|
